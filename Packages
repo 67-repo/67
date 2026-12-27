@@ -1,0 +1,2383 @@
+Package: abgrouper
+Name: ABGrouper
+Section: Utilities
+Maintainer: Spektro <support@iblacklist.com.br>
+Author: Spektro <support@iblacklist.com.br>
+Architecture: iphoneos-arm
+Version: 0.3
+Description: 通讯录分组管理：在通讯录里创建、管理、删除联系人分组，还能把分组导出成 iBlacklist 用的名单并备份/恢复。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/abgrouperDp.php
+Homepage: http://moreinfo.thebigboss.org/moreinfo/abgrouper.php
+dev: alexandre
+Filename: ./debs/abgrouper_0.3.deb
+Size: 315648
+MD5sum: 7616d2567e1c0fa642f4da4529d4ad60
+SHA1: 2c88519b7e9834787fdfc1c24a48e07240dbb500
+SHA256: 0f43d214a8c12a69770d8a0f99ba9f4f29aab9de5268479f68f5cb054dbffd03
+
+Package: com.cocoamug.adblock
+Priority: optional
+Section: Utilities
+Maintainer: Cocoamug Software <contact@cocoamug.com>
+Architecture: iphoneos-arm
+Version: 3.1
+Description: 在 Safari 里屏蔽网页广告。
+Name: AdBlock
+Depends: mobilesubstrate (>= 0.9.2660-1)
+Provides: com.cocoamug.adblock
+Author: Cocoamug Software <contact@cocoamug.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=adblockDpData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=adblockDpData
+Icon: file:///Applications/AdBlock.app/icon.png
+Filename: ./debs/adblock_3.1.deb
+Size: 358108
+MD5sum: 3787f0e4320fb911fa41cb59aec83402
+SHA1: 4f3e7ddae986679f9adf9d2b9293bfa747967d9a
+SHA256: 67682bbb8caacbb07be11102237974cfa014c80d704999ffc9ee7f1a5656f5e1
+
+Package: kr.iolate.airplayserver
+Name: AirPlayServer
+Depends: mobilesubstrate, preferenceloader
+Version: 0.1-8
+Architecture: iphoneos-arm
+Description: 把设备变成 AirPlay 音箱，接收其他设备推送的音频。
+Maintainer: thebigboss.org <http://thebigboss.org>
+Author: iolate <iolate@me.com>
+Section: System
+Tag: purpose::extension
+Installed-Size: 1027
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=airplayserverDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=airplayserverDp
+dev: iolate
+Icon: file:///Library/PreferenceBundles/AirPlayServer.bundle/AirPlayServer@2x.png
+Filename: ./debs/airplayserver_0.1-8.deb
+Size: 352518
+MD5sum: 0dac96795d87dd7db6e5580c1c6212ed
+SHA1: b157f2a7bd7428231e4052cc9db44ccc050f614d
+SHA256: 61a560abe6322801be33d9c195b2bdd47b031b7d8de4d594809633d8ab723235
+
+Name: Anti-Theft
+Package: com.yangshizhong.antitheft
+Priority: optional
+Depends: firmware (>= 4.0), mobilesubstrate, preferenceloader
+Version: 0.0.1-40
+Architecture: iphoneos-arm
+Description: 防盗报警：手机被拿走或拔线时响铃亮屏。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=antitheftDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=antitheftDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Boyd Yang <boyd.yang@gmail.com>
+dev: boydyang
+Section: Tweaks
+Tag: purpose::extension
+Installed-Size: 485
+Icon: file:///Library/PreferenceLoader/Preferences/Anit-Theft@2x.png
+Filename: ./debs/antitheft_0.0.1-40.deb
+Size: 392128
+MD5sum: 0237a66a8684c273278ce66464020e54
+SHA1: 8d108fb42a876daf9d102a2b8f4d16608a40cc02
+SHA256: 08162be7e87bd66c9df89df8f216e60709ab2d98a5a0e365b14dda6d198d4653
+
+Package: kr.iolate.appdialer
+Name: AppDialer
+Depends: mobilesubstrate, libactivator (>= 1.5.5), firmware (>= 4.0), openssl, preferenceloader
+Version: 2.0-3
+Architecture: iphoneos-arm
+Description: 画图案或拨号盘拨号，快速启动 App 和系统功能。
+Maintainer: thebigboss.org <http://thebigboss.org>
+Author: iolate <iolate@me.com>
+Section: Tweaks
+Tag: purpose::extension
+Installed-Size: 541
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=appdialerData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=appdialerData
+dev: iolate
+Icon: file:///Applications/AppDialer.app/icon.png
+Filename: ./debs/appdialer_2.0-3.deb
+Size: 364158
+MD5sum: a36f3f29131d0e5e38fc19182aecba2a
+SHA1: 6f35562f56c99f64b7c9fca03e8c48b439a0fdd0
+SHA256: b3b8e3105f849a15a0d8f772c100b33ea7973a8456c487350a33e649a264156b
+
+Author: Miles <miles@mileskabal.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: AppInfo
+Package: com.mileskabal.appinfo
+Depends: preferenceloader
+Section: Utilities
+Installed-Size: 1523
+Version: 1.6.2
+Architecture: iphoneos-arm
+Description: App 信息：查看已安装应用的 Bundle ID、版本、安装路径等详情。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=appinfoData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=appinfoData
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mileskabal
+Icon: file:///Applications/appinfo.app/Icon.png
+Filename: ./debs/appinfo_1.6.2.deb
+Size: 453554
+MD5sum: cd1fb88fd64e880622099613467d99cc
+SHA1: a28e937962f7e3edb87066da7a9f38edd7ee58ea
+SHA256: 85a1a4d09aaba5cc0d94d3413b14cb3a7e590f32d3e88d2c4119b4bf38345e32
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=areafinderData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=areafinderData
+Author: Tanner Kliewer <tank.9@sbcglobal.net>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Area Finder Free
+Package: com.tkliewer.areafinderfree
+Pre-Depends: firmware (>= 4.0)
+Section: Utilities
+Version: 1.0
+Installed-Size: 946
+Architecture: iphoneos-arm
+Description: 面积计算：各种平面图形的面积都能算。
+dev: tkliewer
+Icon: file:///Applications/Area%20Finder%20Free.app/cool.png
+Filename: ./debs/areafinder_1.0.deb
+Size: 405012
+MD5sum: 7beb2364c088dac64e6a78c6b79acf03
+SHA1: 29ede94866f4239a845aebe8652288e4fe53c62d
+SHA256: 89c834ca6ce6c30a5be31e0aa7c1d656983ecc40454d74fdb914b1834cb7b390
+
+Name: Arkham
+Package: org.thebigboss.arkhamtheme
+Priority: optional
+Depends: firmware (>= 10.0)
+Version: 4.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Arkham 暗黑主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=arkhamthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=arkhamthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Jenny Vanille <jonasneumann45@icloud.com>
+Section: Themes
+Tag: compatible::ios10, compatible::ios11, compatible::ios12
+Installed-Size: 1612
+dev: jonasneumann45
+Filename: ./debs/arkhamtheme_4.0.deb
+Size: 880810
+MD5sum: cbf1f1facd145256d616f2541dca707f
+SHA1: f858ed777d8bfdf4212f726c5dabb17004b22ce8
+SHA256: e8b16f16f03abbafb86c678ac4825974d8a84e9cd9aa762e16af6648dcd5cb8c
+
+Name: AssistantConnect4S
+Package: com.theblacknotebookinc.assistantconnect4s
+Priority: optional
+Depends: firmware (>= 5.0), mobilesubstrate, cy+model.iphone (>= 4)
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: 让非 4S 设备也能用 Siri：把 Siri 认证信息发到设备上。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=assistantconnect4sDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=assistantconnect4sDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Bilal S. Sayed Ahmad <webmaster@bilalsayed.net>
+Section: Utilities
+Tag: purpose::extension
+Installed-Size: 716
+dev: bilalsayed
+Icon: file:///Applications/AssistantConnect4S.app/icon.png
+Filename: ./debs/assistantconnect4s_1.0.0.deb
+Size: 396230
+MD5sum: b5aff27e4fc13412bb2ff3b2bd4af70d
+SHA1: 818b2b2b51a390d6060141b5eea91c755b6ee0b7
+SHA256: 64012d33746200311178e72223728bf5ca148e1774f0f61496df820a9c38667c
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=atimetoolData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=atimetoolData
+Author: niufenfen <niu-fenfen@live.cn>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: aTimeTool
+Package: com.mcleaner.atimetool
+Depends: mobilesubstrate
+Section: Utilities
+Installed-Size: 742
+Version: 1.7
+Architecture: iphoneos-arm
+Description: 定时开关：按设定时间自动开关飞行模式、Edge/3G、定位、蓝牙、WiFi、SSH 等。
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mcleaner
+Filename: ./debs/atimetool_1.7.deb
+Size: 303534
+MD5sum: 1e21959c5dc8265323595aeb41d23957
+SHA1: 1b0e1cf041c49f97fc8b3c59a16eb1478b8e587a
+SHA256: 3108e97242c4fdeb76e4a0f63fe48c1997d6dc09cc9be97db77866ec451a29a9
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=badgesbegoneDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=badgesbegoneDp
+Author: Caleb Mott <mottks28@hotmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Badges Begone
+Package: com.ragingninja.otabegone
+Replaces: com.ragingninja.noappstorebadges, com.ragingninja.nocydiabadges
+Depends: firmware (>= 3.0), com.ericasadun.utilities, com.innoying.sbutils
+Section: Utilities
+Installed-Size: 496
+Version: 2.0.1-1
+Architecture: iphoneos-arm
+Description: 角标管理：移除或自定义任意 App 上的角标数字。
+dev: mottks28
+Tag: purpose::uikit
+Icon: file:///Applications/OTABegone.app/icon.png
+Filename: ./debs/badgesbegone_2.0.1-1.deb
+Size: 467190
+MD5sum: cbc2652f8cb6d9485184ed10f879b3c2
+SHA1: 47d923312cab75404d79c92a84c4b955d64edb32
+SHA256: 3a3cc33c68afd25caf6e3a29ff8a02d99aa9d58130b1844b59cc532ecced8370
+
+Author: Aaron Ash (Charybdis) <support@multifl0w.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Barrel
+Package: com.aaronash.barrel
+Conflicts: net.limneos.sbrotator (<= 2.1.5)
+Section: Tweaks
+Depends: firmware(>= 3.1), mobilesubstrate, preferenceloader
+Version: 1.9.0.2
+Architecture: iphoneos-arm
+Description: 桌面图标滚动特效：翻页时图标像转盘一样转出 3D 立体感，可在设置里调转速与景深。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=barrelData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=barrelData
+Sponsor: thebigboss.org <http://thebigboss.org>
+Tag: purpose::extension, compatible::ios7, compatible::ios8, compatible::ios9, compatible::ios10, compatible::ios11, compatible::ios12, compatible::ios13
+dev: aaronash
+Installed-Size: 1420
+Icon: file:///Library/PreferenceBundles/threedeeprefs.bundle/threedeeprefs@2x.png
+Filename: ./debs/barrel_v1.9.0.2.deb
+Size: 207132
+MD5sum: b8e967f735c3c48ab22df9cc6baea88d
+SHA1: 7c35659fcfdbf339b3d5b260dd7d0e701c7a6df5
+SHA256: d6fe331f36993db0f8ba51576cc611fc7798c30df6d6cfc3826ff33f3e796fd8
+
+Name: Bonzi Buddy
+Package: com.megadev.bonzibuddy
+Priority: optional
+Depends: mobilesubstrate, firmware (>= 13.0), preferenceloader, ws.hbang.common
+Version: 0.1-1
+Architecture: iphoneos-arm
+Description: Bonzi Buddy 桌面宠物移植版（已去掉原版里的那些垃圾代码）。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=bonzibuddyDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=bonzibuddyDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: MegaDev <minazukidev@gmail.com>
+Section: Tweaks
+Tag: purpose::extension, compatible::ios13
+Installed-Size: 1411
+dev: megadev
+Icon: file:///Library/PreferenceBundles/Bonzipref.bundle/icon@2x.png
+Filename: ./debs/bonzibuddy_0.1-1.deb
+Size: 474104
+MD5sum: 056fbdc71f90705f13982a938a5c05d0
+SHA1: 46744e1960427f6e3951052c4116dba2afa175a0
+SHA256: 82e9918fb511e9490146ebec70d9de1a3e7421a2ddcf92ed8eeacf5828f4fa2c
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=bootupDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=bootupDp
+Author: $n1per <arefttt@programmer.net>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: BootUp
+Package: com.arefttt.bootup
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 3.0), preferenceloader
+Section: Tweaks
+Installed-Size: 2013
+Version: 0.1-60
+Architecture: iphoneos-arm
+Description: 在设置里加一个菜单，用来注销、重启或关机，不用再装别的重启工具。
+dev: arefttt
+Tag: purpose::extension, ios7support::1, ios8support::1
+Icon: file:///Library/PreferenceBundles/Bootup.bundle/Icon@2x.png
+Filename: ./debs/bootup_0.1-60.deb
+Size: 338288
+MD5sum: 3c35578ed1933df7d2d4f58b09588d55
+SHA1: 2fad32d3e1a075e3cfab9adf96e95806a4eaf5e5
+SHA256: e204820a26ff2396da78bd8860660d8c55bc88fd74e122432c6540908f531729
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=brightlightDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=brightlightDp
+Author: Paul Wyre <paulwyre@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Bright Light
+Package: com.rebirthcc.brightlight
+Section: Utilities
+Installed-Size: 389
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 把手电筒用起来：调用 iPhone 4 的 LED 补光灯当照明。
+dev: paulwyre
+Filename: ./debs/brightlight_1.0.deb
+Size: 316436
+MD5sum: fb7e079b650071aa829b74c0de8aa6ca
+SHA1: 88a23a1347ff0b90745e1f98e69e818c3d6b407a
+SHA256: 3097528c82953b6e7d2ef01f0e91f76b5dca2e15d2574e330d3d220b2969c0df
+
+Name: ClassicBadges
+Package: org.coolstar.classicbadges
+Priority: optional
+Depends: firmware (>= 7.0), mobilesubstrate (>= 0.9.5000), com.anemonetheming.anemone
+Version: 3.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：经典角标样式。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=classicbadgesDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=classicbadgesDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: CoolStar & sharedRoutine <coolstarorganization@gmail.com>
+dev: coolstar
+Section: Themes
+Tag: purpose::extension, compatible::ios7, compatible::ios8, compatible::ios9
+Installed-Size: 5
+Filename: ./debs/classicbadges_3.0.deb
+Size: 5666
+MD5sum: b939d5fd76e1aa2775c7940a71590183
+SHA1: 6547cffb2a854f5614cdda28c4282324f349b82f
+SHA256: 9d9d013763db5b445bf3e2a84594403cff2f6edbcc77bf4df36c25bd9d315c69
+
+Author: Click Tools <click_tools@163.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Click2Kill(一键清除后台)
+Package: com.3k.debbgkiller
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Section: Tweaks
+Installed-Size: 1818
+Version: 1.2
+Architecture: iphoneos-arm
+Description: 桌面一键图标：重启、清后台、关机等常用操作放在桌面直接点。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=clicktoolsDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=clicktoolsDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: 
+Tag: purpose::extension, role::enduser, compatible::ios7, compatible::ios8
+Icon: file:///Library/PreferenceBundles/bkSettings.bundle/bkSettingsIcon@2x.png
+Filename: ./debs/clicktools_1.2.deb
+Size: 303616
+MD5sum: 448a1592239cd1404ea464072d00b7a4
+SHA1: c956e11a996a1be2120a9b954801cc69e34ac224
+SHA256: 8701b7de770dc12e6babc6412ddb8e63c76cd3955a683390c557a57b45ff9b6f
+
+Package: com.ericday.btsvcman
+Depends: firmware (>= 4.0), mobilesubstrate
+Name: Bluetooth Service Manager
+Version: 1.0.0
+Installed-Size: 853
+Architecture: iphoneos-arm
+Description: 蓝牙服务管理：查看和管理 A2DP、蓝牙键盘、配件等连接状态。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=btsvcmanData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=btsvcmanData
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Eric Day <ibluever@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Section: Utilities
+dev: ericday
+Icon: file:///Applications/btsvcman.app/Icon.png
+Filename: ./debs/com.ericday.btsvcman_1.0.0.deb
+Size: 312466
+MD5sum: 3e8e47f86f5676d30896efd83cc86e3e
+SHA1: 15333bde84a7b941c6f4f4c2ac4f2394352e9c3c
+SHA256: fe8ffe19fe7999d0108bf2ab503259722a031eee09ee5446235c41c634b42b66
+
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mcleanerData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mcleanerData
+Package: com.mcleaner.MCleaner
+Name: MCleaner
+Version: 1.8.3
+Architecture: iphoneos-arm
+Description: 来电短信拦截：支持黑名单、白名单、情景模式与定时规则，可自动拒接和屏蔽。
+Maintainer: MCleaner Team <iphone@mcleaner.com>
+Author: MCleaner Team <iphone@mcleaner.com>
+Section: Utilities
+Depends: mobilesubstrate (>= 0.9.2587-1)
+dev: mcleaner
+icon: file:///Applications/MCleaner.app/Icon.png
+Installed-Size: 668
+Filename: ./debs/com.mcleaner.mcleaner_1.8.3.deb
+Size: 403776
+MD5sum: f4470f0268357618f43363c057e7a0f2
+SHA1: 45b1f21eb59451338c98d7fa895bd557a89e007b
+SHA256: 3b87bd060520f498aa9d24beedc532c428e7a261256cab8f1b7dd6dc749d0f36
+
+Package: org.thebigboss.contactsphotosync
+Depends: firmware (>= 6.0)
+Name: Contacts Photo Sync
+Version: 2.5
+Architecture: iphoneos-arm
+Description: 从 WhatsApp 导入联系人头像到通讯录。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=contactsphotosyncDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=contactsphotosyncDp
+Installed-Size: 1512
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: C. Philipp Sporon <appdevx@yahoo.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Section: Tweaks
+dev: appdevx
+Tag: purpose::uikit, compatible::ios8
+Icon: file:///Applications/Contacts%20Photo%20Sync.app/Icon-60.png
+Filename: ./debs/contactsphotosync_2.5.deb
+Size: 375186
+MD5sum: 2cd9c8199f59f7aa7363be6139500ec0
+SHA1: 7083390177e3b6ea40b39b7ff0f5ec4b50879c44
+SHA256: a133eeb829cac3830b5d677d41bbd3a5de29ed400be7ef22a0675e8f0dd638f6
+
+Author: IArrays <support@iarrays.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Copic For WhatsApp
+Package: com.iarrays.copicforwhatsapp
+Pre-Depends: firmware (>= 9.0), mobilesubstrate, preferenceloader, com.iarrays.libiarrays (>= 1.0.14)
+Depends: mobilesubstrate, preferenceloader, com.iarrays.copic2 (>= 1.14.1)
+Conflicts: com.iarrays.copic10, com.iarrays.copic
+Section: Tweaks
+Installed-Size: 1830
+Version: 1.14.1
+Architecture: iphoneos-arm
+Description: 在 WhatsApp 的收藏、最近、联系人、聊天页显示联系人照片。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=copicforwhatsappDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=copicforwhatsappDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: iarrays
+Icon: file:///System/Library/PreferenceBundles/CopicWASettings.bundle/WhatsApp@2x.png
+Tag: purpose::extension
+Filename: ./debs/copicforwhatsapp_1.14.1.deb
+Size: 408220
+MD5sum: 3dcb2f404dd84a3a7752d6d06dbae3a2
+SHA1: dca65cb51864772fda4c0b8094a9cfd93ced6779
+SHA256: 2debe73570445f3b73e8eb83e8d1447fdcc3f8622a5ce1703316d79e836b965b
+
+Package: crash-reporter
+Architecture: iphoneos-arm
+Pre-Depends: firmware (>=4.0)
+Depends: coreutils, dpkg, grep, jp.ashikase.libcrashreport (>= 1.1.0), jp.ashikase.libpackageinfo (>= 1.1.0), jp.ashikase.techsupport (>= 1.5.0), mobilesubstrate, preferenceloader
+Section: System
+Tag: purpose::uikit, role::enduser
+Name: CrashReporter
+Description: 崩溃收集：出问题时收集日志并发送给开发者。
+Homepage: http://github/ashikase/CrashReporter/
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=crashreporterData
+dev: ashikase
+Author: Lance Fetters (ashikase) <support@ashikase.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Version: 1.16.0-1
+Installed-Size: 1460
+Filename: ./debs/crash-reporter_1.16.0-1_iphoneos-arm.deb
+Size: 341198
+MD5sum: 906cb287729d5169041ad6001fb28ccd
+SHA1: 6942a52e25e5c3bd1e1eb86fb5b8c7b236daa5bb
+SHA256: 00553afe7c101fe2c5eeb43e4d36782fba4d2fd1e139e3517d4cf23974f8abb7
+
+Package: com.freehomepage.casimir-soft.daemontamer
+Depends: firmware (>= 4.0), python, adv-cmds, com.ericasadun.utilities
+Name: DaemonTamer
+Version: 0.8.4
+Architecture: iphoneos-arm
+Description: 进程监控：查看各后台进程的 CPU 与内存占用。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=daemontamerDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=daemontamerDp
+Installed-Size: 577
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Daemon Tamer <daemontamer67@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Section: Utilities
+dev: daemontamer67
+Tag: purpose::extension, role::enduser
+Icon: file:///var/mobile/Library/com.freehomepage.casimir-soft/daemontamer/DaemonTamer64x64.png
+Filename: ./debs/daemontamer_0.8.4.deb
+Size: 400978
+MD5sum: c81abd60d104aa209abd7a580d694156
+SHA1: 2f5f73083b8e87d434a92be44a7094fa2decf627
+SHA256: 4767d71e332c8d3ff93b034f07a2322591e8aec550320f7d9f1d794826b1ccd5
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=datacounterData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=datacounterData
+Author: xh <xianghui83@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Name: Data Counter
+Package: com.blackfacility.dbcounter
+Depends: firmware(>= 3.0), mobilesubstrate
+Section: Utilities
+Installed-Size: 1125
+Version: 1.4
+Architecture: iphoneos-arm
+Description: 流量统计：按周期统计蜂窝数据用量，防止流量超标。
+dev: blackfacility
+Filename: ./debs/datacounter_1.4.deb
+Size: 329114
+MD5sum: e2693c1fbbf0fa3acd377a7c82e1a0d5
+SHA1: 08bff3c9ddffc4b523d92c5bfd7ad29e536f2f24
+SHA256: 5ac98551ade202f0036abe9e9b0dc8100c23a4fb75210c1810712dd99f2e8e00
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=desksmsData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=desksmsData
+Author: Saqeb Akhter <saqeb.akhter@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: DeskSMS
+Package: com.johoja.desksms
+Depends: mobilesubstrate
+Section: Tweaks
+Installed-Size: 813
+Version: 1.0.81
+Architecture: iphoneos-arm
+Description: 把短信转发到 Gmail 和 Google Chat，电脑上也能回。
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: sakhter
+Tag: purpose::extension
+Icon: file:///Applications/DeskSMS.app/Icon.png
+Filename: ./debs/desksms_1.0.81.deb
+Size: 309054
+MD5sum: 8fec412addcbdc679127bf9080dc5da4
+SHA1: e61b158de6f57c34796da198df7fc0aa6dd595df
+SHA256: 93962abaeff486a3477ae901362b2df53ed7e3c762baebdd543baa831b7c21c8
+
+Package: com.thetalogik.emojipad
+Section: Utilities
+Author: Michael <michael@thetalogik.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Architecture: iphoneos-arm
+Installed-Size: 834
+Version: 1.1
+Description: 表情键盘：400 多个表情符号与图标，随时查阅、插入。
+Name: emojiPad
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=emojipadData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=emojipadData
+dev: thetalogik
+Filename: ./debs/emojipad_1.1.deb
+Size: 347138
+MD5sum: ba6eed31468b248030289ea247ea9fc0
+SHA1: e4a17e166d834b77ab80c072ff011db44d456f88
+SHA256: cf34bfcf859ddfa9d5f2afc3c538fe13cd232c9a5f3b0618ef580e3adc14bd57
+
+Name: Excalibur
+Package: com.orange.excalibur
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 1.0-1
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Excalibur 深色金属风主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=excaliburthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=excaliburthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: OrangeThemes <hayter.jonathan@gmail.com>
+Section: Themes
+Tag: compatible::ios10, compatible::ios11
+Installed-Size: 1817
+dev: orangethemes
+Filename: ./debs/excaliburtheme_1.0-1.deb
+Size: 1657680
+MD5sum: 49be4480b2c6dda9a452ef8a05fca7b4
+SHA1: 5588559b7010962b589bd3f1c4c3aaa977bdd8c6
+SHA256: d8e3809a20f553789d51fff0e6959d5ba93254989578d1d1f343d64f211c0a0b
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=freememoryDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=freememoryDp
+Author: CFarzaneh <cameron.farzaneh@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: FreeMemory
+Package: com.cameronfarzaneh.freememory
+Depends: firmware(>= 4.0), com.innoying.sbutils
+Section: Utilities
+Installed-Size: 355
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 桌面小工具，一键释放内存、清掉占用的后台。
+dev: cameronfarzaneh
+Icon: file:///Applications/FreeMemory.app/Icon.png
+Tag: purpose::uikit, role::enduser
+Filename: ./debs/freememory_1.0.deb
+Size: 356966
+MD5sum: 01be88a8a2a5f9fac71db11efdf9b32d
+SHA1: 88644c3ee9904c36338efcab30ee914f35e6bbab
+SHA256: 1abd556eeef7909769bb5139efe7a40a17962bf5629fa72d3ee3af23942dd61f
+
+Package: com.tank9.fshortcuts
+Name: Fshortcuts
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Tanner <tank.9@sbcglobal.net>
+Installed-Size: 795
+Section: Utilities
+Description: 公式求解小工具，算数做题更省事。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=fshortcutsData
+Website: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=fshortcutsData
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: tank9
+Filename: ./debs/fshortcuts_1.0.deb
+Size: 334614
+MD5sum: 37c5c346c618e53616f0230192e7703a
+SHA1: 8e14cc6164d0a8f1e830f79bffc1abd8715084e4
+SHA256: 212d723aef1bf3dc0122953d81b27b711e803693a4e011aab2143bd492550d32
+
+Name: G4rdy
+Package: org.thebigboss.g4rdytheme
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 1.6
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：G4rdy 主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=g4rdythemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=g4rdythemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Hama Gardy <hgardy2@gmail.com>
+Section: Themes
+Tag: compatible::ios8, compatible::ios9, compatible::ios10
+Installed-Size: 1315
+dev: hgardy2
+Filename: ./debs/g4rdytheme_1.6.deb
+Size: 1093840
+MD5sum: 576a64dd63d4be2ad9f9ec858178dd66
+SHA1: 0c3893bf432b1cc883b9d774c712e86f83c1f97c
+SHA256: 3101a0a686e1c490515f0da1b71a2ff04372ed4044760debde128373acc86ff4
+
+Package: com.filippobiga.harlem
+Depends: firmware(>= 6.0), mobilesubstrate, libactivator
+Name: Harlem Shake
+Version: 1.0-1
+Architecture: iphoneos-arm
+Description: 整屏摇摆：让桌面图标一起跳 Harlem Shake 舞蹈。
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: FilippoBiga <filippobiga.dev@gmail.com>
+Section: Tweaks
+dev: filippobiga
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=harlemshakeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=harlemshakeDp
+Installed-Size: 502
+Tag: purpose::extension
+Filename: ./debs/harlemshake_1.0-1.deb
+Size: 494356
+MD5sum: e542a6fd4e6323c449d5096987b545e5
+SHA1: 70beac3be4c27af321e5264795cfb8ce1d294212
+SHA256: 32c84209473c9e1b867114368d23d64efc923c949e9f4cc264f75a08ea3c2a21
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=highscoreeditorData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=highscoreeditorData
+Author: John&Andi <highscoreeditor@aol.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: HighscoreEditor
+Package: com.highscoreeditor.highscoreeditor
+Depends: firmware(>= 3.0)
+Section: Utilities
+Installed-Size: 1055
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 修改存档分数：支持 iBubble、DoodleJump、BioDefense。
+dev: highscoreeditor
+Icon: file:///Applications/HighscoreEditor.app/Icon.png
+Filename: ./debs/highscoreeditor_0.1.deb
+Size: 441458
+MD5sum: 944cfeaaed0a498378d99c978b613d23
+SHA1: 3b4d621911513535661ef13ea95ec63e07df4c41
+SHA256: f8c30f92f274fc2a213576f1dbd368a4e52fc98af48c0a1bc3ee201e3158df0f
+
+Package: com.appuplink.sbcontrols
+Depends: mobilesubstrate
+Name: HomeScreenMusic
+Version: 1.1.0-1
+Architecture: iphoneos-arm
+Description: 桌面图标直接控制 iPod 播放（上一首/播放/下一首）。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=homescreenmusicData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=homescreenmusicData
+Installed-Size: 541
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: iPodUplink <ipoduplink@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Section: Tweaks
+dev: ipoduplink
+Tag: purpose::extension
+Icon: file:///Applications/SBControlsPlayPause.app/play@2x.png
+Filename: ./debs/homescreenmusic_1.1.0-1.deb
+Size: 479784
+MD5sum: ec5615ec8d5de63858e41f91c72dd88a
+SHA1: 19c6b93d648cf73409cc6b8d453129e8d3102e2e
+SHA256: f0061cf7c243689b659828cf5b9023e72f7d0383759c082395a93f73b7f35bf0
+
+Package: org.thebigboss.ilostmyidemo
+Depends: firmware (>= 3.0), mobilesubstrate
+Conflicts: org.thebigboss.ilostmyi
+Name: iLostMyi Demo
+Version: 1.1
+Architecture: iphoneos-arm
+Description: 短信找手机：发一条静默短信即可拿到位置（演示版）。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ilostmyidemoData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ilostmyidemoData
+Installed-Size: 528
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Nikos Laleas <ilostmyi@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Section: Utilities
+dev: nikoslaleas
+Tag: purpose::extension
+Icon: file:///Applications/iLostMyi.app/icon.png
+Filename: ./debs/ilostmyidemo_1.1.deb
+Size: 447446
+MD5sum: dc8eaa0410460bdb723b412e4c0f7311
+SHA1: 93e088973f031726ec828c859720c7daabdc5412
+SHA256: bf962a9f4a1762f045011e12799fa5df1412199da330b7d7702c4bd6ff55a16c
+
+Author: Malcolm Hall <indiekiduk@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Insomnia Pro
+Package: com.malcolmhall.insomniapro
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2), firmware (>= 5.0), libstatusbar, firmware (<< 7.0) | com.rpetrich.rocketbootstrap
+Conflicts: com.imalc.insomnia
+Replaces: com.imalc.insomnia
+Section: Tweaks
+Installed-Size: 1362
+Version: 6.0.1
+Architecture: iphoneos-arm
+Description: 息屏不休眠：锁屏后仍让 App 继续运行、WiFi 保持连接。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=insomniaproData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=insomniaproData
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: malcolmhall
+Icon: file:///Applications/InsomniaPro.app/Icon.png
+Filename: ./debs/insomniapro_6.0.1.deb
+Size: 370444
+MD5sum: 582e6e5ea6f4b43939de3e56110130d0
+SHA1: 08e8b428747340a04487a8919a1eff030cbc8da3
+SHA256: 835d0fad861c173113a38656cb7909f52385a887d0322b3e61755b5c36890c8c
+
+Name: Instacorrector
+Package: com.macciti.instacorrector
+Priority: optional
+Depends: firmware (>= 7), firmware (<= 13.5), winterboard
+Version: 1.1
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Instagram 图标修正。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=instacorrectorDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=instacorrectorDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: WolfTonix <Wolftonix@yahoo.com>
+Section: Themes
+Tag: compatible::ios13
+Installed-Size: 215
+dev: wolftonix
+Filename: ./debs/instacorrector_1.1.deb
+Size: 88944
+MD5sum: 09cf2c0ea78c7b98f70f4e9eed77510f
+SHA1: 667148a8680b6a99bc6006330ae6df8f16c89fc4
+SHA256: 00e3f388744ad6ad2c11cc24b73497a03d929af23302185288a2678d77b8bbef
+
+Name: iOS 10 iCons Theme
+Package: com.kurdios.ios10xtheme
+Priority: optional
+Depends: firmware (>= 11.0), com.anemonetheming.anemone
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：iOS 10 风格图标集。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ios10iconsthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ios10iconsthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Makwan BK <makwanbarzan@gmail.com>
+Section: Themes
+Tag: compatible::ios11
+Installed-Size: 323
+dev: makwanbarzan
+Filename: ./debs/ios10iconstheme_1.0.deb
+Size: 134806
+MD5sum: 4f33dc205ee2173e2772b0b3014f482f
+SHA1: 708189c0ca881a95c5f62b83ddf1373f758c19ff
+SHA256: 20512f3c506beed4e486f9500c3c0d88dbd0425abfe6f6143be3a6477d56d954
+
+Name: iPhone X Dock (Non-Plus Devices)
+Package: org.thebigboss.iphonexdocknonplustheme
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：iPhone X 风格 Dock（非 Plus 机型）。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iphonexdocknonplusthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iphonexdocknonplusthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Ethan Malinow <ethanmalinow10@gmail.com>
+Section: Themes
+Tag: compatible::ios8, compatible::ios9, compatible::ios10, compatible::ios11
+Installed-Size: 43
+dev: ethanmalinow10
+Filename: ./debs/iphonexdocknonplustheme_1.0.deb
+Size: 11542
+MD5sum: f14cbb315a8dc596381b7c1c135ba6dc
+SHA1: 997ed65f2b29806be5edfe7c4e562ae4a169226b
+SHA256: 541f0430a3f59180e0561dadd25e1148e1cf134a75b4ec55dd2727d979cac1f9
+
+Name: iPhone X Dock (for Plus devices)
+Package: org.thebigboss.iphonexdocktheme
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 1.0-1
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：iPhone X 风格 Dock（Plus 机型）。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iphonexdockthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iphonexdockthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Ethan Malinow <ethanmalinow10@gmail.com>
+Section: Themes
+Tag: compatible::ios8, compatible::ios9, compatible::ios10, compatible::ios11
+Installed-Size: 52
+dev: ethanmalinow10
+Filename: ./debs/iphonexdocktheme_1.0-1.deb
+Size: 31142
+MD5sum: 5e0e5ac24254e58797695b9ab639af97
+SHA1: 7a6be6b3eaf498d4a554828a574fe611bf460a85
+SHA256: 6c89b6fa2060e88b6f13e86978840eedc1a2fcf8dfc9cbacd2c7d1f9386bc760
+
+Name: iPhone X Theme
+Package: com.masond3v.iphonextheme
+Conflicts: com.105120.11element-, com.105120.11elementp
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：iPhone X 风格图标与界面。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iphonexthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iphonexthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: MasonD3V <masond3v@protonmail.com>
+Section: Themes
+Tag: compatible::ios8, compatible::ios9, compatible::ios10
+Installed-Size: 511
+dev: masond3v
+Filename: ./debs/iphonextheme_1.0.deb
+Size: 362036
+MD5sum: d7f361e8f1cc9d962676d3773473c437
+SHA1: 76fab767af24497bfccdbce51a5ed4d66c5986e9
+SHA256: f9efba1543e82bffda82fde45115b5417494e895f405a60a9869e4a292c90029
+
+Name: IP Tracker
+Package: com.innomote.iptracker
+Priority: optional
+Depends: firmware (>= 4.0)
+Version: 1.0
+Architecture: iphoneos-arm
+Description: IP 定位：查询任意 IP 地址的大致地理位置。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iptrackerDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iptrackerDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Krishna Sagar <krishnasagarpm@gmail.com>
+Section: Utilities
+Installed-Size: 509
+dev: krishnasagarpm
+Icon: file:///Applications/IP%20Tracker.app/IP-Tracker-Icon.png
+Filename: ./debs/iptracker_1.0.deb
+Size: 449752
+MD5sum: e44fed8c731bebb4b94a4ad1cd0eccc9
+SHA1: e3ebfa6646b036fe515039705fcfd11f9f9f4624
+SHA256: 1d9ce17c650c169207abbf822a5c933c28c681717365f489a2e1eceb39cb04cb
+
+Name: JOE - Text Editor
+Package: net.was.joe
+Priority: optional
+Depends: firmware(>= 3.0), ncurses
+Version: 3.7-1
+Architecture: iphoneos-arm
+Description: GNU JOE：功能完整的命令行文本编辑器。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=joetexteditorDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=joetexteditorDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Wizardry and Steamworks <office@grimore.org>
+dev: wizardryandsteamworks
+Section: Utilities
+Tag: purpose::console
+Installed-Size: 6512
+Filename: ./debs/joetexteditor_3.7-1.deb
+Size: 444920
+MD5sum: 8d15b592474329efc30a4d911fe5e86c
+SHA1: d5fc6a54167d4df7b13ee9db7486e9ff94943267
+SHA256: f16d13289da0c8e55c1b3b7dc602ab884ed2069beb586402d31a092357a86407
+
+Package: org.thebigboss.keyshortcutpro
+Depends: firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: org.mustafaa.keyshortcut
+Name: KeyShortcut Pro
+Version: 1.8.1-1
+Architecture: iphoneos-arm
+Description: 键盘快捷键与配置文件自定义。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=keyshortcutproDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=keyshortcutproDp
+Installed-Size: 1540
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mustafa Gezen (switchpwn) <mustiigezen@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Section: Tweaks
+dev: switchpwn
+Tag: purpose::extension, compatible::ios7, compatible::ios8, compatible::ios9
+Icon: file:///Library/PreferenceBundles/KeyShortcut.bundle/KeyShortcut@2x.png
+Filename: ./debs/keyshortcutpro_1.8.1-1.deb
+Size: 471132
+MD5sum: 1442de184793984172abf0a0450d6d2e
+SHA1: 9802651219b952a3943f8a78df8121260d794b25
+SHA256: 811ed1d764847f1623218d91c4f2ad99be35097ff0e11c8e2595f955a2ea2cb5
+
+Author: Patrick <patriccsimpson@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Light Keys
+Package: com.patrick.lightkeys
+Depends: firmware (>= 13.0), mobilesubstrate (>= 0.9.5000), preferenceloader, ws.hbang.common (>= 1.11)
+Conflicts: com.gnos.bloard, com.patrick.darkkeysxii
+Section: Tweaks
+Installed-Size: 624
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 把键盘换成浅色（白色）外观。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=lightkeysDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=lightkeysDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: patriccsimpson
+Tag: purpose::extension, compatible::ios13
+Icon: file:///Library/PreferenceBundles/lightkeysprefs.bundle/icon@2x.png
+Filename: ./debs/lightkeys_1.0.deb
+Size: 340806
+MD5sum: 7671a96d712068aa1d806f568d9bd08c
+SHA1: 83d01b57f6724d284c806afbf67ba5ab48957e81
+SHA256: 944c61b54a6fc1a07405f76c51108155e3c00826a92ea697ae70c775262691dc
+
+Name: Limit
+Package: org.thebigboss.limittheme
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 0.3-2
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Limit 极简主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=limitthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=limitthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: silentshotghost <silentshotghost@gmail.com>
+Section: Themes
+Tag: compatible::ios11
+Installed-Size: 5512
+dev: silentshotghost
+Filename: ./debs/limittheme_0.3-2.deb
+Size: 629400
+MD5sum: 3a43b81a60d170419ecad624ee9abdec
+SHA1: 655ef47119aa01f8ec7d7aed53c6f2ae2779cbcc
+SHA256: f8be78b5fa2ce20ce317a0b512c77a37b34792965f1151384b253d6e408cfaa6
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=lockdownliteDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=lockdownliteDp
+Author: David M <iptmDeveloper@yahoo.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Lockdown Lite
+Package: com.iptm.lockdownlite
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), com.iptm.sbinfograbber
+Conflicts: com.iptm.lockdownpro, com.iptm.lockdownproios7
+Section: Tweaks
+Installed-Size: 5912
+Version: 1.1.1
+Architecture: iphoneos-arm
+Description: 给单个 App 加密码锁，别人拿到手机也打不开。
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: ipodtouchmaster05
+Tag: purpose::extension
+Icon: file:///System/Library/PreferenceBundles/LockdownLiteSettings.bundle/LockdownProSettingsIcon@2x.png
+Filename: ./debs/lockdownlite_1.1.1.deb
+Size: 1728956
+MD5sum: a8ed3c7e72f9c7a72c76060dd986d005
+SHA1: 508a3510a24f2dc0408dc4107b79384853e8a1d5
+SHA256: 8b9babd3a445d36425ef344bfcbcff75e95e4f2d9c50c3d89bb41da1424d606c
+
+Name: LockNice
+Package: com.ahmedmakls.locknice
+Conflicts: LockNice
+Replaces: LockNice
+Priority: optional
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common, com.spark.libsparkcolourpicker
+Version: 1.0-4
+Architecture: iphoneos-arm
+Description: 锁屏美化：调整锁屏界面的外观样式（时间字体、滑块、背景等）。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=lockniceDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=lockniceDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: ahmedmakls <makhl.2266@yahoo.com>
+Section: Tweaks
+Tag: purpose::extension
+Installed-Size: 1620
+dev: ahmedmakls
+Icon: file:///Library/PreferenceBundles/LockNice.bundle/icon@2x.png
+Filename: ./debs/locknice_1.0-4.deb
+Size: 445996
+MD5sum: e5a6bb00237674758eacc8c918bc574a
+SHA1: e7aaa40c89f31afbb0fdc5acac25bce25b366a28
+SHA256: 0a8b7ca9cfb09a649d39b873a3bd7b78738cb057ed69e092abb34a76f556301d
+
+Package: com.complicatedstuff.logome
+Name: LogoMe
+Version: 2.2-1
+Architecture: iphoneos-arm
+Depends: curl (>= 7.17.1-4)
+Description: 换开机 Logo：不用重刷、不用重新越狱就能改开机画面。
+Homepage: http://www.complicatedstuff.com/
+Maintainer: planetbeing <planetbeing@gmail.com>
+Author: planetbeing <planetbeing@gmail.com>
+Section: System
+dev: planetbeing
+Depiction: http://moreinfo.thebigboss.org/moreinfo/LogoMeDp.php
+Filename: ./debs/logome_2.2-1.deb
+Size: 330548
+MD5sum: 86d91b10d80c92c049c1a9cdc6025351
+SHA1: 259d0908730f28b249438d32c426e181f33194a6
+SHA256: 9652ab886ebba8f9fa7e05fc026e51514aa1a9cb70096683cd7b67df226517e9
+
+Name: MakwaniOS For iPad
+Package: org.thebigboss.makwaniosthemeipad
+Priority: optional
+Depends: firmware (>= 8.0), com.anemonetheming.anemone
+Version: 1.2
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：MakwaniOS 主题（iPad 版）。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=makwaniosipadthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=makwaniosipadthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Makwan BK <makwanbarzan@gmail.com>
+Section: Themes
+Tag: compatible::ios11
+Installed-Size: 2312
+dev: makwanbarzan
+Filename: ./debs/makwaniosipadtheme_1.2.deb
+Size: 1071738
+MD5sum: 0ba80e7d8769cbf3b63334b8823b96f4
+SHA1: 38f349440d3daf982e27dd29a9a4638e3e6f6e8c
+SHA256: 1860eb4afd1770c2d6d02006c97dfa6954e6d8e7b4d2848d68e94acc792bf3d6
+
+Name: MakwaniOS
+Package: org.thebigboss.makwaniostheme
+Priority: optional
+Depends: firmware (>= 8.0), com.anemonetheming.anemone
+Version: 1.2
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：MakwaniOS 主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=makwaniosthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=makwaniosthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Makwan BK <makwanbarzan@gmail.com>
+Section: Themes
+Tag: compatible::ios11
+Installed-Size: 3112
+dev: makwanbarzan
+Filename: ./debs/makwaniostheme_1.2.deb
+Size: 1732434
+MD5sum: f8a5f6589e46b7b40033b21862203578
+SHA1: fa05113f7f70d507223d3106932cdd164beea5dc
+SHA256: e3c21cd26ba047258e427d91e6bcfe2c040bf81663eb9cd0d95882487cd4011c
+
+Author: Gabriele Filipponi <gabriele.filipponi@yahoo.it>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: MathTeacher
+Package: com.peppa.mathteacher
+Depends: firmware (>= 12.0), mobilesubstrate
+Section: Tweaks
+Installed-Size: 830
+Version: 1.1.1
+Architecture: iphoneos-arm
+Description: 加强版计算器，支持更多运算与换算。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mathteacherDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mathteacherDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: gabrielefilipponi
+Tag: purpose::extension, compatible::ios12
+Filename: ./debs/mathteacher_1.1.1.deb
+Size: 325962
+MD5sum: 3398a8ae7b5a57aad4b58059d8247624
+SHA1: 1de07ce3f62d98c7868f0ee6a2028c10fc714eef
+SHA256: e8eb818e43690360bc1edce70f81c9043a2363e2907a6b68b5d2174bdc59a056
+
+Package: it.drcomputer.mediaexport
+Depends: firmware(>= 4.0)
+Name: MediaExport
+Version: 1.0-7
+Architecture: iphoneos-arm
+Description: 导出短信里的图片、视频和音频到相册或文件。
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: DrComputerIT <alberto@drcomputer.it>
+Section: Utilities
+dev: albertalicious
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mediaexportDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mediaexportDp
+Installed-Size: 1012
+Icon: file:///Applications/MediaExport.app/Icon.png
+Filename: ./debs/mediaexport_1.0-7.deb
+Size: 328960
+MD5sum: 5b49ea3fa288614b7efb9bb6efceda72
+SHA1: 1712ff4bb16c246a1db7972d1250fff6d5b19330
+SHA256: b4edc746eb472a28f4a9a625b4398b3e2d5732d967f4180da5c47b30732d5367
+
+Author: Kenneth Ackerson <PearApps@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: MorseCode
+Package: com.pear.morsecode
+Section: Utilities
+Installed-Size: 996
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 摩斯电码输入法：用点和划来打字母。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morsecodeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morsecodeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: pearapps
+Icon: file:///Applications/MorseCode.app/icon.png
+Filename: ./debs/morsecode_1.0.deb
+Size: 384946
+MD5sum: df6ab854be48ae6b94c01e3cf0706deb
+SHA1: baf69396e605a75746cebba2976b02fb53bc61c4
+SHA256: 0e834c3b3da008e51784fd718b3fdf30b18da060ee8b0347dcba649dd564c18d
+
+Package: jp.ashikase.multiiconmover
+Name: MultiIconMover
+Architecture: iphoneos-arm
+Description: 桌面图标批量移动：长按让图标抖动后，逐个点选多个图标，再一起拖到目标页面或文件夹。
+Homepage: http://iphone-tweaks.googlecode.com/
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=multiiconmoverData
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Lance Fetters (ashikase) <support@ashikase.com>
+Section: System
+Depends: mobilesubstrate, firmware (>= 3.0), firmware (<< 10.0)
+Conflicts: jp.ashikase.multiiconmover.plus, jp.ashikase.folderenhancer (<< 1.5.0)
+dev: ashikase
+Sponsor: thebigboss.org <http://thebigboss.org>
+Version: 1:1.2.0-1
+Installed-Size: 208
+Filename: ./debs/multiiconmover_1.2.0-1_iphoneos-arm.deb
+Size: 28316
+MD5sum: a59c37ceff74446b90c1ce115f1592e1
+SHA1: f3199f45c54c0969bd98662d84f625a9012122c0
+SHA256: fd1a8eecdfe6628629e3b92b7d9f8197cf4564337d0cc0a7a68c6e5b9df4718a
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=multitunesDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=multitunesDp
+Author: Harrison Apps, LLC <support@harrisonapps.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: MultiTunes
+Package: com.harrisonapps.multitunes
+Depends: firmware(>= 3.0)
+Section: Utilities
+Installed-Size: 1421
+Version: 1.0.2
+Architecture: iphoneos-arm
+Description: 让一台设备同时和多个 iTunes 资料库同步，不再互相覆盖。
+dev: harrisonapps
+Filename: ./debs/multitunes_1.0.2.deb
+Size: 321316
+MD5sum: bc0af4fedae6ad69786dbce9d4f72c4d
+SHA1: 3adfdfb44dfe25491321c78bc497a27389d389ac
+SHA256: 1575b0f4a4a5c256c17b72c165adee2aaffc148d2d27a10e929a9e8e6d59b097
+
+Package: us.maxim.myswitcher
+Depends: mobilesubstrate, firmware (>= 4.2), preferenceloader, libstatusbar
+Name: MySwitcher
+Version: 2.0
+Architecture: iphoneos-arm
+Description: 增强后台多任务栏，切换 App 更顺手（iOS 4.2.1 以上）。
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Maximus <imaximusx@gmail.com>
+Section: Tweaks
+Installed-Size: 465
+dev: maximus
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=myswitcherData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=myswitcherData
+Icon: file:///Library/PreferenceLoader/Preferences/MySwitcher/MSwitcher@2x.png
+Filename: ./debs/myswitcher_2.0.deb
+Size: 406932
+MD5sum: e2d4017957ec43a5ecb836638b2d48ea
+SHA1: e42ddc6e785ba22f25bc59c50951ac3f37ccbe63
+SHA256: a42eac34352b01729626fe3ad5455a4f0e65eeebfb45492f25fb30a795be128f
+
+Package: com.jamied360.ncsettings
+Version: 1.4.1
+Priority: extra
+Section: 主题美化
+Maintainer: poetic_folly <poetic_folly@modmyi.com>
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm
+Name: NCSettings
+Description: 通知中心快捷开关：下拉通知中心出现一排开关（飞行模式、Wi-Fi、蓝牙、亮度、手电筒等），可自选并拖动排序。
+Author: JamieD360 <jamied360@hotmail.co.uk>
+Sponsor: ModMyi.com <http://modmyi.com/forums/index.php?styleid=31>
+Icon: file:///Library/PreferenceLoader/Preferences/com.jamied360.ncsettings/icon@2x.png
+Filename: ./debs/ncsettings_1.4.1_iphoneos-arm.deb
+Size: 359646
+MD5sum: 33352eb7e5616be1c45d4b33426a6ca3
+SHA1: 52e91d0cc832e8b611aa448e7c3216b776b16fe5
+SHA256: afbc08d3cdceb93f404b646999387b31679ffa6d70cf9d5499216052d06db141
+
+Name: Newroz Color
+Package: com.thebigboss.newrozcolortheme
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Newroz 彩色主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=newrozcolorthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=newrozcolorthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: @Ali_hsen_kurdi <mmma5882@gmail.com>
+Section: Themes
+Tag: compatible::ios10, compatible::ios11
+Installed-Size: 1317
+dev: mmma5882
+Filename: ./debs/newrozcolortheme_1.0.deb
+Size: 608768
+MD5sum: 8450a564be6d17f555766b40859e3b6c
+SHA1: 12c0270d7e974e3d53d07d146976932c8d387ecf
+SHA256: 1c054ddc9aca900198b7095842039d7d0668fb095a1e22c491f2de70d3ce8a99
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=noappstorebadgesDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=noappstorebadgesDp
+Author: Caleb Mott <mottks28@hotmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: No AppStore Badges
+Package: com.ragingninja.noappstorebadges
+Depends: firmware (>= 3.0), com.innoying.sbutils, com.ericasadun.utilities
+Section: Utilities
+Installed-Size: 370
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 一键清掉 App Store 图标上的数字角标。
+dev: mottks28
+Tag: purpose::uikit
+Icon: file:///Applications/NoAppStoreBadges.app/icon.png
+Filename: ./debs/noappstorebadges_1.0.deb
+Size: 380208
+MD5sum: 38f74957c354570439767af0d23c48f3
+SHA1: e2324eaa3f0e9875a2ae26874765d6faa33093fd
+SHA256: 6c09868d07a64f057bef426f21dedc70893ecca62b3443ef79e906ea5c89b7d4
+
+Author: ShemeshApps <tomerjshemesh@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: NotiBlock
+Package: com.shemeshapps.notiblock
+Depends: firmware (>= 11.0), mobilesubstrate, ws.hbang.common, preferenceloader, applist
+Section: Tweaks
+Installed-Size: 728
+Version: 0.0.6
+Architecture: iphoneos-arm
+Description: 通知拦截：按 App 屏蔽推送，自己掌控通知。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=notiblockDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=notiblockDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: shemeshapps
+Tag: purpose::extension
+Icon: file:///Library/PreferenceBundles/NotiBlockPref.bundle/icon@2x.png
+Filename: ./debs/notiblock_0.0.6.deb
+Size: 362416
+MD5sum: 3794cde59c7eb7674b64bed5080df9fa
+SHA1: 86c0ce2462cb18da8c8f003070dfb06acf01ee47
+SHA256: 2d6a4591637d0f4d7e765f0a44d61aa96906334b61259969fd98e0f087715c73
+
+Author: Kenneth Ackerson <PearApps@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: PasswordGen
+Package: com.pear.passwordgen
+Section: Utilities
+Installed-Size: 637
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 密码生成器：多种规则随机生成强密码。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=passwordgenData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=passwordgenData
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: pearapps
+Icon: file:///Applications/PasswordGenerator.app/icon.png
+Filename: ./debs/passwordgen_1.0.deb
+Size: 314736
+MD5sum: bbe34200a8b5fa281d7fb1f25fad9c7d
+SHA1: 759e58082596dd3d4a18d214e50b3a872048277f
+SHA256: b25c51655288215cb0db3e7564aed027353c1e9d0cc2960e442f2d2ce56aeeda
+
+Author: Adam Bell <postoffice@adambell.me>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: PostOffice
+Package: ca.adambell.postoffice
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
+Section: Tweaks
+Installed-Size: 2521
+Version: 1.1-1
+Architecture: iphoneos-arm
+Description: 通知转发：把手机上的通知推送到 Google Glass。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=postofficeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=postofficeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: adambellme
+Tag: purpose::extension
+Icon: file:///Library/PreferenceBundles/iOSPushrPreferences.bundle/iOSPushrPreferencesIcon@2x.png
+Filename: ./debs/postoffice_1.1-1.deb
+Size: 351886
+MD5sum: 74bc6105a9d1a14a08c579b47dd08b7b
+SHA1: 8eb0e57bd3e93a2b84d3072882b5d15a8002de60
+SHA256: 2dce16ba4d92aad0ce3166904502cf6d4439d45df851fd47bee8956f5ece1491
+
+Package: com.isoftru.quickboard
+Name: QuickBoard (3.0)
+Version: 1.8.3-1
+Section: Utilities
+Depends: mobilesubstrate,com.isoftru.quicksms(>=1.7.9-1),com.isoftru.quickbirthday(>=1.7.5-1), com.isoftru.quickcalendar(>=1.7.5-1)
+Conflicts: com.isoftru.quickboard3
+Architecture: iphoneos-arm
+Homepage: http://isoftcom.com/
+Tag: role::developer, purpose::library
+Maintainer: isoftcom.com <isoftteamsupport@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+Author: isoftcom.com <isoftteamsupport@gmail.com>
+dev: isoftru
+Description: 快速应用面板：常用 App 集中在一处，一划即开。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/QuickBoardDp.php
+Filename: ./debs/quickboard_1.8.3-1.deb
+Size: 315376
+MD5sum: 60d48ccf0fe4fce135c4f76059e1fedd
+SHA1: 189abe626c296c49fb6bbe7a4f6c0a2fd66c0d6c
+SHA256: e2bc4f78e3454a5c18b990ca48f2c0185d50815bec550bbe210c37ff71b4b84b
+
+Name: Rang
+Package: com.thebigboss.rangtheme
+Priority: optional
+Depends: firmware (>= 9.0), com.anemonetheming.anemone
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Rang 彩色渐变主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=rangthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=rangthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: @Ali_hsen_kurdi <mmma5882@gmail.com>
+Section: Themes
+Tag: compatible::ios10, compatible::ios11
+Installed-Size: 15317
+dev: mmma5882
+Filename: ./debs/rangtheme_1.0.deb
+Size: 1019756
+MD5sum: a613a841047f89725c1d15ded8112511
+SHA1: 93ce49cccfada476f7b1755a7e6ab56e6ea5113d
+SHA256: 8b77bbcd2ee8e60edc512fe3a4dc72478b5c9962ccfe130a4c89e234721e9e41
+
+Author: Chris <krzysiekr@mac.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Real Battery
+Package: com.chrissoftware.realbattery
+Section: Utilities
+Installed-Size: 592
+Version: 1.0-1
+Architecture: iphoneos-arm
+Description: 真实电量：显示精确到个位的电池百分比，不做时间估算。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=realbatteryData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=realbatteryData
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: chrissoftware
+Filename: ./debs/realbattery_1.0-1.deb
+Size: 408194
+MD5sum: 893011a96d461962b874ec94a7bdd94d
+SHA1: c5b91c9b9bfeaf13f36f9af9f9318e8fc113be66
+SHA256: 1406779b612ad1399b90052e635f6a4ddb7557587ec6dff8b67b994eab7e9a8e
+
+Author: Yllier <yllier.dev.y@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: RingerX Lite
+Package: com.yllier.ringerxlite
+Depends: firmware (>= 6.0), mobilesubstrate, libactivator, libstatusbar, preferenceloader, applist
+Conflicts: com.yllier.ringerx
+Section: Tweaks
+Installed-Size: 889
+Version: 1.23
+Architecture: iphoneos-arm
+Description: 自定义来电与通知的铃声、震动方式。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ringerxliteDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ringerxliteDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: yllier
+Tag: purpose::extension
+Icon: file:///System/Library/PreferenceBundles/RingerXPreferences.bundle/RingerX@2x.png
+Filename: ./debs/ringerxlite_1.23.deb
+Size: 380986
+MD5sum: cdc19989adb98eef76deb414d22a53ad
+SHA1: 76c216421efb5a89e31ffbd9be3032bca1ef62cf
+SHA256: 3c52abb71b171f1e881368cfeaebe6d963d5d851caa9996260971f859d5aa726
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=rockringData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=rockringData
+Author: niufenfen <turandotq@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: RockRing
+Package: com.turandot.rockring
+Depends: mobilesubstrate
+Section: Utilities
+Installed-Size: 380
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 定时换铃声：到设定时间自动切换成指定铃声。
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: niufenfen
+Filename: ./debs/rockring_1.0.deb
+Size: 312964
+MD5sum: b86c8a0e9644fb09fa0773f32a5ab1fc
+SHA1: 79569e698fc4c111e33f6514d09fe4924a5cc832
+SHA256: 93ddca4e6eb5fb787170fb22ff9b220cfecf2c1e63fa72a4170d87261de6fe0e
+
+Name: RoundDockXI
+Package: com.xandesign.rounddockxi
+Priority: optional
+Depends: firmware (>= 9.0), com.anemonetheming.anemone
+Version: 1.4
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：圆角 Dock（iPhone X 风）。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=rounddockxithemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=rounddockxithemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: XanDesign <unixdesignios@gmail.com>
+Section: Themes
+Tag: purpose::theme,compatible::ios9, compatible::ios10, compatible::ios11
+Installed-Size: 148
+dev: xandesign
+Filename: ./debs/rounddockxitheme_1.4.deb
+Size: 96532
+MD5sum: 421c735cc3e5ca9d29feb1c5dab3017a
+SHA1: 4b40d9182aa60a62412dc48c07f3e7afb72f0eb2
+SHA256: aa8400770b2b8f034f6246438b410e646fc123096cae30193893b75a0a9002ca
+
+Name: Shadows Dock
+Package: com.macciti.shadowsdock
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 1.3
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：阴影 Dock 底座。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=shadowsdockthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=shadowsdockthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: WolfTonix <Wolftonix@yahoo.com>
+Section: Themes
+Tag: compatible::ios7, compatible::ios8, compatible::ios9, compatible::ios10
+Installed-Size: 762
+dev: wolftonix
+Filename: ./debs/shadowsdocktheme_1.3.deb
+Size: 31268
+MD5sum: 35f471ba447de8063355f9d686650490
+SHA1: 188d007a5f5003dd85cd217bbb216c8c1ec7307e
+SHA256: 08432747c370ad6fe67254d853acb567be77e172ea84c9d7f468e20c6c84c5da
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=shadowsocksDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=shadowsocksDp
+Author: Linus Yang <laokongzi@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: ShadowSocks
+Package: com.linusyang.shadowsocks
+Depends: firmware (>= 3.0)
+Section: Networking
+Installed-Size: 4441
+Version: 0.3.2-3
+Architecture: iphoneos-arm
+Description: Shadowsocks 代理客户端，用于科学上网。
+dev: laokongzi
+Tag: purpose::uikit
+Icon: file:///Applications/MobileShadowSocks.app/Icon.png
+Filename: ./debs/shadowsocks_0.3.2-3.deb
+Size: 1221574
+MD5sum: 5c07d40cde863ac418126581e3fc31e0
+SHA1: 6e27cef9db1fccb1840769b23c1822c635699a6f
+SHA256: d5c74217e5aa7e725db0951e78c593ab8bb07a7c926d7b2a2f5d23b5771f6fbf
+
+Author: IArrays <support@iarrays.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: ShareMe
+Package: com.iarrays.shareme
+Pre-Depends: firmware (>=7.0)
+Depends: mobilesubstrate, preferenceloader, com.iarrays.libiarrays (>= 1.0.13), com.rpetrich.rocketbootstrap
+Section: Tweaks
+Installed-Size: 1324
+Version: 1.14.1
+Architecture: iphoneos-arm
+Description: 把短信对话整理成报告并分享出去。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=sharemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=sharemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: iarrays
+Icon: file:///System/Library/PreferenceBundles/ShareMeSettings.bundle/ShareMe@2x.png
+Tag: purpose::extension
+Filename: ./debs/shareme_1.14.1.deb
+Size: 343648
+MD5sum: 6dba99117b1b0d5ae5f5cbcb267fb606
+SHA1: 75eeb2a9eebf25775fdba44fb6cb5a7735f4af86
+SHA256: c83bf472bcd9811090ce04deedab874c629bed4824214485dc05a4fcc6b58feb
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=sharememosDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=sharememosDp
+Author: iOSDevT <tweaks@iosdevt.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: ShareMemos
+Package: com.iosdevt.sharememos
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0), preferenceloader (>= 2.2.2)
+Section: Tweaks
+Installed-Size: 419
+Version: 1.0-2
+Architecture: iphoneos-arm
+Description: 备忘录分享：可发送到 Dropbox、Droplr、WhatsApp、MessageMe 等。
+dev: iosdevt
+Tag: purpose::extension, ios7support::1, ios8support::1
+Icon: file:///Library/PreferenceBundles/ShareMemosPrefs.bundle/ShareMemosPrefs@2x.png
+Filename: ./debs/sharememos_1.0-2.deb
+Size: 418124
+MD5sum: fd4d8e3046fa30dc0f91d587601d04b9
+SHA1: 08901ac64e02d8cafa9f204435be807bd7920d4c
+SHA256: 55f9aabc106417d0e8306179cfde12bd414a606a23d6aa83fb49d9f7d72fcdf9
+
+Name: Text-Based
+Package: org.thebigboss.textbasedtheme
+Priority: optional
+Depends: firmware (>= 7.0), com.anemonetheming.anemone
+Version: 1.5.5
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：纯文字风格主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=textbasedthemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=textbasedthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Ethan Malinow <ethanmalinow10@gmail.com>
+Section: Themes
+Tag: compatible::ios8, compatible::ios9, compatible::ios10, compatible::ios11
+Installed-Size: 1913
+dev: ethanmalinow10
+Filename: ./debs/textbasedtheme_1.5.5.deb
+Size: 363310
+MD5sum: 8859e27d2eec61d306724257dabcfea7
+SHA1: 6e4b641abd9795d9e5b46aa7b8224d1890c72b69
+SHA256: 29d0d4303ed7ecf24b6135d995654468dc8b39c25a94838ad778ba06ea04fed4
+
+Author: iThemesGh <hamodegh@me.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Aluminum SliderKnob HD Theme
+Package: org.thebigboss.aluminumhdslidertheme
+Depends: winterboard, firmware (>= 5.1), gsc.hidpi
+Section: Themes
+Installed-Size: 44
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：铝合金风格解锁滑块（高清）。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=aluminumhdsliderthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=aluminumhdsliderthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: hamodegh
+Filename: ./debs/theme_aluminumhdslidertheme_1.0.deb
+Size: 27076
+MD5sum: 78f2c914ed33dc4e09386448af1771ec
+SHA1: 07998124e66d6fd86a1c9d87ef1e70d8a3d64ab6
+SHA256: f5a009d56a1ee1a936800bd24690f64868f4bfea6906c1ca3be84b3a37485173
+
+Author: thekorhys <thekorhys@yahoo.com.mx>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Aluminum Style Switcher Knobs Theme
+Package: org.thebigboss.aluminumswitcherknobstheme
+Depends: winterboard, firmware (>= 5.0)
+Section: Themes
+Installed-Size: 88
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：铝合金风格后台切换按钮。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=aluminumswitcherknobsthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=aluminumswitcherknobsthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: thekorhys
+Filename: ./debs/theme_aluminumswitcherknobstheme_1.0.deb
+Size: 18558
+MD5sum: 21412ad135920add60a6f90b48e6b459
+SHA1: 800b5827149bd8267be50f079debe7c66fe8ad94
+SHA256: beb162ff7c49b59a0f540e1a9ef02c59bbcaf8768c26da0d73dc7dbeac6e7694
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mula <mulamula83@sky.com>
+Name: Arsenal FC Dynamic Theme
+Package: org.thebigboss.arsenalfcdynamictheme
+Section: Themes
+Installed-Size: 1829
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：阿森纳动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=arsenalfcdynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=arsenalfcdynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mulamula83
+Filename: ./debs/theme_arsenalfcdynamictheme_1.0.deb
+Size: 1273820
+MD5sum: 2140261a012a4707a400b4b0acea10c5
+SHA1: 00cd717226272ef7184c0fd10a10b9eba2ac6e98
+SHA256: c59ee7e635e8005b5e62d5129a26d5a5400d157ed9315075c72e79c6ed422e69
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mula <mulamula83@sky.com>
+Name: Aston Villa Dynamic Theme
+Package: org.thebigboss.astonvilladynamictheme
+Section: Themes
+Installed-Size: 2619
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：阿斯顿维拉动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=astonvilladynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=astonvilladynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mulamula83
+Filename: ./debs/theme_astonvilladynamictheme_1.0.deb
+Size: 1745190
+MD5sum: ac7c6b7cf5e879e805e3cfc06b3dcbf8
+SHA1: 052e252f2abf1ea0b650ecba95169c488ac79ab8
+SHA256: d9b50479d45df28532e839b23459bf2c316f4ab8fbf190fd7466520090ef05f7
+
+Author: SicKn3ss <sickn3ss1993@googlemail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: BMW M Signal Bars Theme
+Package: org.thebigboss.bmwmsignalbarstheme
+Depends: winterboard, firmware (>= 5.0)
+Section: Themes
+Installed-Size: 224
+Version: 2.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：BMW M 风格信号格。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=bmwmsignalbarsthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=bmwmsignalbarsthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: sickn3ss1993
+Filename: ./debs/theme_bmwmsignalbarstheme_2.0.deb
+Size: 67980
+MD5sum: dea2be549ef3ce34e4f6a6c2f87f163b
+SHA1: 38e3c545c50db101616c1086fb0cc09ac120e5f1
+SHA256: 589e872a6c21ecf59e05ea3ebaf406ec7df321e4d166c530e88a33d1c3808418
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Keith Mielke <keithmielke@gmail.com>
+Name: Breaking Bad Dynamic Theme
+Package: org.thebigboss.breakingbaddynamictheme
+Section: Themes
+Installed-Size: 2129
+Version: 1.3
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：绝命毒师动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=breakingbaddynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=breakingbaddynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: keithmielke
+Filename: ./debs/theme_breakingbaddynamictheme_1.3.deb
+Size: 1048504
+MD5sum: bf9b6e7b286f0135fad3d34d69c70333
+SHA1: 5a19feb210cf99b45be20bdaf88a0e6274468f2d
+SHA256: 00d4bf6ba6801604d37001b04b5df6d1867e277485532db425a35451202c4f0f
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mula <mulamula83@sky.com>
+Name: Cardiff City Dynamic Theme
+Package: org.thebigboss.cardiffcitydynamictheme
+Section: Themes
+Installed-Size: 1919
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：卡迪夫城动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=cardiffcitydynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=cardiffcitydynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mulamula83
+Filename: ./debs/theme_cardiffcitydynamictheme_1.0.deb
+Size: 1431004
+MD5sum: e55d49291e6e1d2aab88efb6a3c902e8
+SHA1: d4781e741fdab5f80fc30d20ff315cfdf292bd3d
+SHA256: da36fe67a623902cec53593e73f82cff570343af0243b608dc594ddd18c750ca
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mula <mulamula83@sky.com>
+Name: Chelsea FC Dynamic Theme
+Package: org.thebigboss.chelseafcdynamictheme
+Section: Themes
+Installed-Size: 1429
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：切尔西动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=chelseafcdynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=chelseafcdynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mulamula83
+Filename: ./debs/theme_chelseafcdynamictheme_1.0.deb
+Size: 649016
+MD5sum: 6a5d5215c1ff3fa28fa87a994058362c
+SHA1: b92f0c5ab1c3d8ceec12789d23c6f1402dab1ee6
+SHA256: 2628bb96952293dca32db682f330bfb56dcdfd0abee52a14a387bed550058d82
+
+Author: iThemesGh <hamodegh@me.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Cydia Slider HD Theme
+Package: org.thebigboss.cydiahdsliderstheme
+Depends: winterboard, firmware (>= 5.1), gsc.hidpi
+Section: Themes
+Installed-Size: 68
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Cydia 风格解锁滑块（高清）。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=cydiahdslidersthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=cydiahdslidersthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: hamodegh
+Filename: ./debs/theme_cydiahdsliderstheme_1.0.deb
+Size: 57032
+MD5sum: a4e81f98215fd8c5babe47c6293687f2
+SHA1: 3d26e02c2d89f7790908872f38908a7679bcd78f
+SHA256: 380f796e7166698b641bd82fd9c9c4a9472323afca5872bb98d6b70753eaec15
+
+Author: Raayed S. (TheEpicDude) <raayedthemes@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Detroit Lions Theme by TheEpicDude
+Package: org.thebigboss.detroitlionsraayedtheme
+Depends: winterboard, firmware (>= 4.0)
+Section: Themes
+Installed-Size: 228
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：底特律雄狮主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=detroitlionsraayedthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=detroitlionsraayedthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: raayedthemes
+Filename: ./debs/theme_detroitlionsraayedtheme_1.0.deb
+Size: 79094
+MD5sum: 60f7c8b9413d9c6a4afb1b248f5aa49f
+SHA1: 5d17df65510f0c53fe729d1a38a35b8840edf179
+SHA256: 6a6a9712ea23275a0c0847bcf41bfa6aaf6109dc1886553ae6b9b31df4c1fa32
+
+Author: enriquein <enriquein@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Dot Network Icons Theme
+Package: org.thebigboss.dotnetworkindicatorstheme
+Depends: winterboard, firmware (>= 5.0), gsc.hidpi
+Section: Themes
+Installed-Size: 116
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：圆点信号图标。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dotnetworkindicatorsthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dotnetworkindicatorsthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: enriquein
+Filename: ./debs/theme_dotnetworkindicatorstheme_1.0.deb
+Size: 9008
+MD5sum: 82d778eeb2d4297c590815ecad4854ac
+SHA1: 495ecd066761d8728b83b04f25af04f56f4bcc57
+SHA256: ab1c2ca14a7d2bd235c4234e4a418f9d1964b80d368110c0c063eae0871e3a89
+
+Author: Flavv Gangs <contact@flavv.fr>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Flavv Loading Spinner Theme
+Package: org.thebigboss.flavvloadingspinnertheme
+Depends: winterboard, firmware (>= 4.0)
+Section: Themes
+Installed-Size: 676
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Flavv 加载转圈样式。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=flavvloadingspinnerthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=flavvloadingspinnerthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: flavvgangs
+Filename: ./debs/theme_flavvloadingspinnertheme_1.0.deb
+Size: 120502
+MD5sum: 151ebeb88244326f704682eacdb0279e
+SHA1: c56ad10a334d9d30a0b5ed78bffabe84991733e8
+SHA256: 5cc02675d5b11a80ccf2798bfd3a86bc1622c3a40da776d9e5227f9748be56a8
+
+Author: Jailbreakstyle <tanguygago@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: gainsbourg Style Theme
+Package: org.thebigboss.gainsbourgstyletheme
+Depends: winterboard, firmware (>= 4.0)
+Section: Themes
+Installed-Size: 1540
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Gainsbourg 复古风格主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=gainsbourgstylethemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=gainsbourgstylethemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: jailbreakstyle
+Filename: ./debs/theme_gainsbourgstyletheme_1.0.deb
+Size: 1560592
+MD5sum: 2f35a06ad89369037be00131038b4937
+SHA1: 250f3554951dea8375a960f25bc1569ce42e6894
+SHA256: e892ec8a2c0f24e6dc6f786996916ce0a1a02e76a9b33cf1ae0ba033f916e4cd
+
+Author: Raayed S. & Shifan S <raayedthemes@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Gangnam Style Theme by Raayed
+Package: org.thebigboss.gangnamstyleraayedtheme
+Depends: winterboard, firmware (>= 4.0)
+Section: Themes
+Installed-Size: 168
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：江南 Style 主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=gangnamstyleraayedthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=gangnamstyleraayedthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: raayedthemes
+Filename: ./debs/theme_gangnamstyleraayedtheme_1.0.deb
+Size: 67476
+MD5sum: 7b9bd48e9fb00d1e2bee23d839dbd392
+SHA1: 3041ecc7cddd7b157bfe48061bf89786390b8b5b
+SHA256: 30ad349c5d08d2db1b7ce8d7158a23bd573cf02d47f29b0dfda260e99c8f27bf
+
+Author: Flavv Gangs <contact@flavv.fr>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Homer Simpson Volume HUD Theme
+Package: org.thebigboss.homersimpsonvolumehudtheme
+Depends: winterboard, firmware (>= 4.0)
+Section: Themes
+Installed-Size: 532
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：辛普森音量条样式。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=homersimpsonvolumehudthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=homersimpsonvolumehudthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: flavvgangs
+Filename: ./debs/theme_homersimpsonvolumehudtheme_1.0.deb
+Size: 539578
+MD5sum: 63e44e941a48474d310d51614e1a9714
+SHA1: e3ffec121e405784f8fa3ff45fe96bd19bad36e0
+SHA256: ed737b3092fb2abb2ad6043d551b1f05a7d2eb08b47e883b2897812522b4fb62
+
+Author: Feras Younis Qr <ferasqr@hotmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: iOS 7 Dock Theme
+Package: org.thebigboss.ios7docktheme
+Depends: firmware (>= 4.0), winterboard
+Section: Themes
+Installed-Size: 40
+Version: 1.1
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：iOS 7 风格 Dock 底座。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ios7dockthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ios7dockthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: ferasqr
+Filename: ./debs/theme_ios7docktheme_1.1.deb
+Size: 7288
+MD5sum: 5a0e1455102eb1a38c305083213b9117
+SHA1: 2e78bc4ea3290488398a32f151472a5350f6a44b
+SHA256: 6bb2b1c5436dc7343598320e73e4e2599711cb909b771a1cbfee679b2ecfd0d5
+
+Author: Feras Younis Qr <ferasqr@hotmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: iOS 7 Slider Theme
+Package: org.thebigboss.ios7slidertheme
+Depends: firmware (>= 4.0), winterboard
+Section: Themes
+Installed-Size: 32
+Version: 1.1
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：iOS 7 风格解锁滑块。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ios7sliderthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ios7sliderthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: ferasqr
+Filename: ./debs/theme_ios7slidertheme_1.1.deb
+Size: 5116
+MD5sum: c03d238168e8eea0e84ae75d7891daf2
+SHA1: ad3cc52610b42002070fef903272c3d5da9e274f
+SHA256: fa0cf510323dc34ab886320745724fd05fc85561178fd70db7b89918ca6a5ff0
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mula <mulamula83@sky.com>
+Name: Man City Dynamic Theme
+Package: org.thebigboss.mancitydynamictheme
+Section: Themes
+Installed-Size: 2119
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：曼城动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mancitydynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mancitydynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mulamula83
+Filename: ./debs/theme_mancitydynamictheme_1.0.deb
+Size: 1495836
+MD5sum: 613c58649f294313eadd76ab97530f75
+SHA1: 49aeec291e52b56a6db3243f9cbc2225229e2d88
+SHA256: ff28fab448f3f73a53638b91b207bfc69cb7b24aebce4c85f148cb0f19472c78
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Rickylung <rickylung88@gmail.com>
+Name: Man U Dynamic Theme
+Package: org.thebigboss.manudynamictheme
+Section: Themes
+Installed-Size: 1919
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：曼联动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=manudynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=manudynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: rickylung88
+Filename: ./debs/theme_manudynamictheme_1.0.deb
+Size: 1392486
+MD5sum: 339bb5ea3b4a050888402850d27147e1
+SHA1: 1d3a941325d7364edd86ab32579992b851b88c65
+SHA256: dc97edf05755239f6a4f84a05fb8dc4b8120d23e7ed94878a46915d4035a3159
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mula <mulamula83@sky.com>
+Name: Nottingham Forest Dynamic Theme
+Package: org.thebigboss.nottinghamforestdynamictheme
+Section: Themes
+Installed-Size: 1419
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：诺丁汉森林动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nottinghamforestdynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nottinghamforestdynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mulamula83
+Filename: ./debs/theme_nottinghamforestdynamictheme_1.0.deb
+Size: 849834
+MD5sum: 70bf21592d26535c91b9d3cf3d942119
+SHA1: f2986e1a93d7fc6730108192c4685e7d2e4d7354
+SHA256: 7e562841ea597f36a6dd2f4fe6f43a9b6d3526d7a63d6669c93c345cad45fdd2
+
+Author: mahamedalaa <m_otife@yahoo.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: OrangeTheme
+Package: org.thebigboss.orangetheme
+Depends: winterboard, firmware (>= 4.0)
+Section: Themes
+Installed-Size: 655
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Orange 橙色主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=orangethemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=orangethemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mahamedalaa
+Filename: ./debs/theme_orangetheme_1.0.deb
+Size: 599150
+MD5sum: 6f4ffb675e8407306b058988ce8e6ef9
+SHA1: 505e74c9a16f8d1a12203d1da5b2640c5161cf47
+SHA256: eec73d9647afb5b7eeba40b123ce52caabb0409157255b657ab4b6a3a2b9aab1
+
+Author: M.Duman <info@mduman.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: PurpleBlue Aluminum Switches Theme
+Package: org.thebigboss.purplebluealuminumsiwtchestheme
+Depends: winterboard, firmware (>= 4.0)
+Section: Themes
+Installed-Size: 182
+Version: 2.2
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：紫蓝铝合金开关样式。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=purplebluealuminumsiwtchesthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=purplebluealuminumsiwtchesthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mduman
+Filename: ./debs/theme_purplebluealuminumsiwtchestheme_2.2.deb
+Size: 33758
+MD5sum: 0a6db3c4413a0e2dff8c141d6fc3442a
+SHA1: a8d90fa16b0228810f747301347b0d2633da8c28
+SHA256: 0774625b809dd34702089abee9d0a2a88c1441cd77d9965f0eda4d6276559133
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Piers Elliott <theartstudent@gmail.com>
+Name: Soft Icons Auto-Generated
+Package: com.skyfoxdesign.softiconsautogentheme
+Section: Themes
+Installed-Size: 19
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：柔和风自动生成图标。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=softiconsautogenthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=softiconsautogenthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: skyfoxdesign
+Filename: ./debs/theme_softiconsautogentheme_1.0.deb
+Size: 17606
+MD5sum: 560e8bc91c11cd398a0d447c27328729
+SHA1: 2dd0b1c7f3afbf2db9d41798d4fe01a47b18b6d3
+SHA256: ac6aeed956f1287d80dde9c28edf754e3fc5eb15d15e71abec20f3277a97096b
+
+Author: Zander Adams <doverknight@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Suave Extras HD Theme
+Package: org.thebigboss.suaveextrashdtheme
+Depends: winterboard, firmware (>= 5.0), gsc.hidpi
+Section: Themes
+Installed-Size: 2236
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Suave Extras 高清主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=suaveextrashdthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=suaveextrashdthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: doverknight
+Filename: ./debs/theme_suaveextrashdtheme_1.0.deb
+Size: 1030388
+MD5sum: a66cc1ff512c8a71281c0fe876128fd4
+SHA1: 7391248b3678abd3c9b64cca44ca3159007a8972
+SHA256: 31ddd1199d4ea05961d99382328bc6638b05b0e76aefff9acc6f3b002f30b6e0
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mula <mulamula83@sky.com>
+Name: Tottenham Hotspur Dynamic Theme
+Package: org.thebigboss.tottenhamhotspurdynamictheme
+Section: Themes
+Installed-Size: 1519
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：热刺动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=tottenhamhotspurdynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=tottenhamhotspurdynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mulamula83
+Filename: ./debs/theme_tottenhamhotspurdynamictheme_1.0.deb
+Size: 948154
+MD5sum: 32240b1064917fc401a50a062034ae83
+SHA1: db6cba8933c9c22810c9d48546a699ddc5cb39b2
+SHA256: 9248231ec027b6f0a01de1ebe3885fb5fe3dc20b58876ab8eafe71a1f2910092
+
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Mula <mulamula83@sky.com>
+Name: Wolverhampton Wanderers Dynamic Theme
+Package: org.thebigboss.wolverhamptondynamictheme
+Section: Themes
+Installed-Size: 1629
+Version: 1.0
+Architecture: iphoneos-arm
+Depends: winterboard, firmware (>= 7.0)
+Description: WinterBoard 主题素材：狼队动态主题。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wolverhamptondynamicthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wolverhamptondynamicthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: mulamula83
+Filename: ./debs/theme_wolverhamptondynamictheme_1.0.deb
+Size: 991154
+MD5sum: bbb73cde5b74aa784542921db2c515b6
+SHA1: 001e7f9781de308377e440534bcec0c7244affca
+SHA256: da7687b35cbd28debee1a8d73a63bbf93af5c5e65a0916b74942929b1f0cd404
+
+Author: Richiegigabit <richiegigabit@yahoo.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Zelda Status Bar Theme
+Package: org.bigboss.zeldastatusbartheme
+Depends: winterboard, firmware (>= 5.0)
+Section: Themes
+Installed-Size: 1564
+Version: 1.0
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：塞尔达状态栏图标。装好后进 WinterBoard 勾选即生效。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=zeldastatusbarthemeDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=zeldastatusbarthemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: richiegigabit
+Filename: ./debs/theme_zeldastatusbartheme_1.0.deb
+Size: 49624
+MD5sum: 4464a3a280091cdb858c76b3bb9d2ce8
+SHA1: 74e85c808a516926d604755a8af36489689adc9e
+SHA256: 0ae858765e205fb65182b0d2806f7d1f68491548651f257d45e0c328b77fde87
+
+Package: org.thebigboss.themeiconmaker
+Name: ThemeIconMaker
+Version: 2.0
+Architecture: iphoneos-arm
+Description: 为主题补齐缺失的 App 图标，避免套主题后有图标没换。
+Depends: firmware (>= 4.3), gsc.armv7
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=themeiconmakerData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=themeiconmakerData
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Philippe <philippemail1@gmail.com>
+Section: Utilities
+Installed-Size: 509
+dev: philippemail1
+Icon: file:///Applications/ThemeIconMaker.app/icon.png
+Filename: ./debs/themeiconmaker_2.0.deb
+Size: 409990
+MD5sum: 79ab32b866520251ffe9b1c88ec5570c
+SHA1: 30318f613be6aa71dbda9caccdf5c29d8f007bc0
+SHA256: 17e58ac2193c00ec25abd408e77bcc6b407cb32a11048d2366b95b623b61ff89
+
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=thrulerData
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=thrulerData
+Author: Thomrong Panyangam <thomrong2000@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: thRuler
+Package: com.thomrong.thruler
+Section: Utilities
+Installed-Size: 394
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 屏幕尺子：把手机当直尺量长度。
+dev: thomrong
+Filename: ./debs/thruler_1.0.deb
+Size: 377616
+MD5sum: 7cc7fc46d301260c49f48bfaa4892a5f
+SHA1: cd5ac1614a98d5619144286a8cd2a6a61c14d109
+SHA256: 94758a03c22bebbc7bef44dc6f5ca040d018d468f075fbf1045b293f5859a6dc
+
+Name: tor
+Package: fm.was.tor
+Priority: optional
+Depends: firmware (>= 3.0), gawk, preferenceloader, com.ericasadun.utilities, adv-cmds, grep, openssl, fm.was.libevent
+Version: 0.2.6.10
+Architecture: iphoneos-arm
+Description: Tor 客户端：接入 .onion 匿名网络。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=torDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=torDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Wizardry and Steamworks (WaS) <office@grimore.org>
+dev: wizardryandsteamworks
+Section: Networking
+Installed-Size: 9717
+Icon: file:///Library/PreferenceLoader/Preferences/TorSettings@2x.png
+Filename: ./debs/tor_0.2.6.10.deb
+Size: 1891520
+MD5sum: dd4cebe1bcbd3bab8ce251a215fbad01
+SHA1: d89fb47b5ac7931d91853c45bffcfc1f0e04f8d7
+SHA256: c403dfd182db56cc5d1b7152eeeb981c3f1c682b8bd31ade33b2ce4cd6f191f3
+
+Package: com.shmoopillc.touchsniper
+Depends: firmware(>= 4.0), mobilesubstrate, preferenceloader
+Name: TouchSniper
+Version: 1.1.0-1
+Architecture: iphoneos-arm
+Description: 触点在屏幕上显示十字准星，演示、录屏时看得很清楚。
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Shmoopi <shmoopillc@gmail.com>
+Section: Tweaks
+dev: shmoopi
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=touchsniperDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=touchsniperDp
+Installed-Size: 586
+Tag: purpose::extension
+Icon: file:///Library/PreferenceBundles/touchsnipersettings.bundle/touchsnipersettings@2x.png
+Filename: ./debs/touchsniper_1.1.0-1.deb
+Size: 481238
+MD5sum: 985f17c2d556f2a2b67801f3c602ceef
+SHA1: e321839ef0f75db5dc67e51d0394cb15c868c510
+SHA256: 8731533dfa33d06b4314e966949a0c6cbeac35761e70b889eb6e95371ea86343
+
+Author: Kenneth Ackerson <PearApps@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Translator
+Package: com.pear.translator
+Section: Utilities
+Installed-Size: 658
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 调用 Google 翻译，在设备上快速翻译文字。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=translatorData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=translatorData
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: pearapps
+Icon: file:///Applications/GoogleTranslate.app/icon.png
+Filename: ./debs/translator_1.0.deb
+Size: 320862
+MD5sum: 219d3b237d3611caa39333d47a3fef26
+SHA1: 723c443a40e48bda273fc3a067b92ec53526cb34
+SHA256: a7102799e5dbb94fe199824ff5d4cabf1648bceb405acc62bb3a0e9efea9b888
+
+Name: Trivice-Dark
+Package: org.thebigboss.trivicetheme
+Priority: optional
+Depends: firmware (>= 10.0), com.anemonetheming.anemone
+Version: 2.1.3
+Architecture: iphoneos-arm
+Description: WinterBoard 主题素材：Trivice 暗色主题。装好后进 WinterBoard 勾选即生效。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=trivicethemeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=trivicethemeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Dooverty <dooverty.design@gmail.com>
+Section: Themes
+Tag: compatible::ios10, compatible::ios11
+Installed-Size: 1612
+dev: dooverty
+Filename: ./debs/trivicetheme_2.1.3.deb
+Size: 1371734
+MD5sum: 6c454782cfae4f3c691670966d3d09dc
+SHA1: ca7a2478ed05301b4ea6d248f357aaf7a7870937
+SHA256: 8178d4072588e440148425a8db7a4e8c511eaec8d469749c90bc02c85533f95c
+
+Author: Majd Alfhaily <tweetbot@freemanrepo.me>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Tweetbot+
+Package: me.freemanrepo.tweetbotplus
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5000), com.rpetrich.rocketbootstrap
+Conflicts: com.thomasfinch.favebot, com.imokhles.twbenhancer, com.imokhles.twbenhancerlite
+Section: Tweaks
+Installed-Size: 1813
+Version: 1.1.0
+Architecture: iphoneos-arm
+Description: Tweetbot 增强插件包，给 Tweetbot 加额外功能。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=tweetbotplusDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=tweetbotplusDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: freemanrepo
+Tag: purpose::extension, role::enduser, compatible::ios7, compatible::ios8
+Icon: file:///Library/Application Support/Tweetbot+/Tweetbot+.png
+Filename: ./debs/tweetbotplus_1.1.0.deb
+Size: 487064
+MD5sum: d4a24b0f9dd2998563d0aaf5c9ef4ec1
+SHA1: 30ff6187ebd5f813b6b785dd896b171e09c9ea36
+SHA256: cf15330380b8f78bf400d8225eff6ca3d0e44a44f7f038e56b0d750496670c77
+
+Package: com.malcolmhall.udidcalculator
+Name: UDID Calculator
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 设备信息：查看序列号、IMEI、ECID、蓝牙与 WiFi 地址，并演示 UDID 的计算过程。
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Malcolm Hall <indiekiduk@gmail.com>
+Section: Utilities
+Installed-Size: 753
+Icon: file:///Applications/UDIDCalculator.app/Icon.png
+dev: malcolmhall
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=udidcalculatorDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=udidcalculatorDp
+Filename: ./debs/udidcalculator_1.0.deb
+Size: 328990
+MD5sum: 575046ed30302e33404ca562b2cd4d32
+SHA1: 643edec2686b914f833d85adf7a639f16b7e09a5
+SHA256: 4af3a0f1433c235f769396b1a1bd352da35867410c71609ba835af82276e833d
+
+Package: com.whale.whalepet.full
+Name: WhalePet
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 鲸鱼娘桌面宠物：一只小鲸鱼常驻桌面游动，附带 WhalePet 设置 App，可调大小、位置与动画速度。
+Maintainer: juhua
+Author: juhua
+Section: Tweaks
+Depends: firmware (>= 6.0), mobilesubstrate
+Conflicts: com.whale.whalepet, com.whale.whalepet.app
+Replaces: com.whale.whalepet, com.whale.whalepet.app
+Filename: ./debs/whale_pet_1.0_iphoneos-arm.deb
+Size: 14688118
+MD5sum: e509cbd6bbb265fce2df2a4516eeeb18
+SHA1: 03d64befe0bae694f693f5171f735ff7e1aed770
+SHA256: bf7a3d7db95af8f348c648983c55d291b9a4aba34be317a4183ac5810d61de5c
+
+Name: WhatsApp Stealth Mode
+Package: com.guyk.whatsappstealthmode
+Priority: optional
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5000)
+Version: 0.0.1-79
+Architecture: iphoneos-arm
+Description: WhatsApp 隐身：隐藏在线状态，并冻结「最后上线」时间。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=whatsappstealthmodeDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=whatsappstealthmodeDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Guy Kaplan <gkpln3@gmail.com>
+Section: Tweaks
+Tag: purpose::extension, ios7support::1, ios8support::1
+Installed-Size: 2311
+dev: gkpln3
+Filename: ./debs/whatsappstealthmode_0.0.1-79.deb
+Size: 488286
+MD5sum: ac2bb31412e91a5a0f0263b6323c794c
+SHA1: 994d6edba89305fda426d228d93df9c5ed41fec3
+SHA256: 7dd782dfcb3bc2d17fab2d10588b4c603b2bae15f01fd00bf08d0ec29641c6ee
+
+Package: winterboard
+Version: 0.9.3919
+Priority: optional
+Section: 主题
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Pre-Depends: dpkg (>= 1.13.25-5)
+Depends: mobilesubstrate (>= 0.9.3225-1), killall, preferenceloader, findutils, net.howett.pincrush (>= 0.0.1-23) | pincrush
+Conflicts: com.modmyifone.winterboardicon, winterboardsettings, themesettings, com.iphonerepocenter.transparentdockfor3xtheme
+Provides: theme-manager
+Replaces: com.modmyifone.winterboardicon, winterboardsettings, themesettings, com.iphonerepocenter.transparentdockfor3xtheme
+Architecture: iphoneos-arm
+Name: WinterBoard
+Description: 主题引擎：装上后可在「选取主题」里挑 .theme 主题包，换图标、壁纸、状态栏、锁屏等界面素材，是绝大多数主题的基础。
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+Filename: ./debs/winterboard_0.9.3919_iphoneos-arm.deb
+Size: 111034
+MD5sum: 3211d4c6862c5531c985d210f20daaa2
+SHA1: fdd187d44a276e851f132b6d89b24c2c773b7220
+SHA256: 704195bd9b93e1b1690a73a769fed12375ee879ebba7b59a0298f1589ea3244d
+
+Author: Kenneth Ackerson <PearApps@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: WriteHTML
+Package: com.pear.writehtml
+Section: Utilities
+Installed-Size: 623
+Version: 1.0
+Architecture: iphoneos-arm
+Description: 在手机上编写并直接预览 HTML 代码。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=writehtmlData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=writehtmlData
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: pearapps
+Icon: file:///Applications/WriteCode.app/icon.png
+Filename: ./debs/writehtml_1.0.deb
+Size: 306756
+MD5sum: 8f559b99d31f32f4134d7afc6125aa3b
+SHA1: b849b705eb342d1f072786bcc9e19141debe2125
+SHA256: f9a0b9dd84d1ab3a66dec9298794bbeca5f29c035916b28863db393416194b04
+
+Name: XB-AutoNetwork
+Package: com.oly.xb-autonetwork
+Priority: optional
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Version: 1.8
+Architecture: iphoneos-arm
+Description: 按需自动关闭 WiFi 或数据网络，省电用。
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=xbautonetworkDp
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=xbautonetworkDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Olivier Crespo <ocbarrio@yahoo.es>
+Section: Tweaks
+Tag: purpose::extension, compatible::ios11, compatible::ios12, compatible::ios13
+Installed-Size: 999
+dev: olycreba
+Icon: file:///Library/PreferenceBundles/XBAutoNetwork.bundle/XBAutoNetwork@2x.png
+Filename: ./debs/xbautonetwork_1.8.deb
+Size: 307704
+MD5sum: e8db6f99560da99a05510c3ca7cd9801
+SHA1: 37806a9c1c8c5a17b17c0e6f1d5ffd684cc679ca
+SHA256: ef4210cc1b4f7733827e46f3d48cdf59d19e567110bf78a830220474b332dacf
+
+Package: com.xcubes.xdrive
+Name: xDrive
+Version: 1.4.3
+Depends: com.xcubes.xdaemon
+Architecture: iphoneos-arm
+Description: WiFi 移动硬盘：通过 Samba 把设备挂成局域网共享盘。
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=xdriveData
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=xdriveData
+Maintainer: x cube studios <iphone@xcubes.com>
+Author: x cube studios <iphone@xcubes.com>
+Section: System
+Installed-Size: 1230
+dev: xcube
+Filename: ./debs/xdrive_1.4.3.deb
+Size: 433638
+MD5sum: fb06ab17e4dc54d8ded30df77da0f9fd
+SHA1: bfee71bb7bf1fecc0a890e74a10b4af30f6bdc0f
+SHA256: edd10b98ce1d2eac91812d9e007154d9bc5305ed3d78c9f36968b7132c4cdf89
